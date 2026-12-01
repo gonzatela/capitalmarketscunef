@@ -3231,3 +3231,26 @@ footer {
   .brand-display .club-brand-wordmark { width: calc(100% - 64px); }
   .page-brand { margin-bottom: 20px; }
 }
+
+.hero-event-card.hero-panel {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 0;
+  background: #f6f5f2;
+}
+.hero-panel img {
+  height: 280px;
+  min-height: 0;
+  object-fit: contain;
+}
+.hero-panel:hover img { transform: none; }
+.hero-panel .hero-event-overlay {
+  position: static;
+  flex: 1;
+  background: var(--blue);
+}
+.hero-panel strong { margin-top: 12px; font-size: 13px; }
+#panel-aresbank { grid-column: 1 / -1; scroll-margin-top: 90px; }
+#panel-aresbank p, #panel-aresbank ul { line-height: 1.6; margin-bottom: 1rem; }
+#panel-aresbank ul { padding-left: 1.3rem; }
